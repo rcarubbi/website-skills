@@ -32,7 +32,7 @@ List separately what the owner must hear about: spam or hacked posts, placeholde
 
 Read [TASTE.md](TASTE.md) first, and the design notes of the user's other sites if there are any.
 
-**Load the installed design skills before proposing anything. This is required, not optional.** Look through the available skills for UX, UI and visual design and invoke them: `impeccable`, `frontend-design` and `ui-ux-pro-max` where installed, plus the ones that fit the job (motion, accessibility, performance). Follow their process in this step and again in steps 3 and 4. If they disagree, the brief and the user's conventions win, then this skill, then the design skills. If none is installed, say so to the user. Name the skills used in the proposal and in the final report.
+**Load the installed design skills before proposing anything. This is required, not optional.** Look through the available skills for UX, UI and visual design and invoke them: `impeccable`, `frontend-design` and `ui-ux-pro-max` where installed, plus the GSAP skills (`gsap-core`, `gsap-timeline`, `gsap-scrolltrigger`, and `gsap-react` with Next.js) for the motion that brings the site to life, and any others that fit the job (accessibility, performance). Follow their process in this step and again in steps 3 and 4. If they disagree, the brief and the user's conventions win, then this skill, then the design skills. If none is installed, say so to the user. Name the skills used in the proposal and in the final report.
 
 Derive A, B and C from the ledger. Each one grows from something only this business has: its shopfront, its tools, its craft. Give each:
 
