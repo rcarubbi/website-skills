@@ -32,6 +32,8 @@ List separately what the owner must hear about: spam or hacked posts, placeholde
 
 Read [TASTE.md](TASTE.md) first, and the design notes of the user's other sites if there are any.
 
+**Load the installed design skills before proposing anything. This is required, not optional.** Look through the available skills for UX, UI and visual design and invoke them: `impeccable`, `frontend-design` and `ui-ux-pro-max` where installed, plus the ones that fit the job (motion, accessibility, performance). Follow their process in this step and again in steps 3 and 4. If they disagree, the brief and the user's conventions win, then this skill, then the design skills. If none is installed, say so to the user. Name the skills used in the proposal and in the final report.
+
 Derive A, B and C from the ledger. Each one grows from something only this business has: its shopfront, its tools, its craft. Give each:
 
 - a name and a one-sentence concept, and why it suits the audience
@@ -46,7 +48,7 @@ Strip colour, type and images in your head: if two structures still match, redo 
 
 ## 3. Build the chosen direction
 
-Read [BUILD.md](BUILD.md). Write the project's `DESIGN.md` first (concept, colour tokens, type, shape, photo treatment, motion, copy rules), then build to it.
+Read [BUILD.md](BUILD.md), and reload the design skills from step 2 if they are no longer in context. Before styling, compare typefaces by rendering the real headline over a real photo. Write the project's `DESIGN.md` first (concept, colour tokens, type, shape, photo treatment, motion, copy rules), then build to it.
 
 - Every ledger entry reaches the site. Correct spelling silently; flag any larger copy edit. Claims, reviews, credentials and photos of completed work come only from the ledger.
 - Compose mobile as its own layout.
@@ -56,7 +58,7 @@ Read [BUILD.md](BUILD.md). Write the project's `DESIGN.md` first (concept, colou
 
 ## 4. Verify
 
-Run three independent reviews, in parallel where possible: design against `DESIGN.md` and TASTE.md, migration against the ledger, functionality against BUILD.md's checklist. Look at screenshots yourself at 360, 390, 768, 1024, 1440 and 1920 pixels, plus a short laptop (1366x650), and at frames sampled during each animation, not only its end state. Fix, then re-run what failed.
+Run three independent reviews, in parallel where possible: design against `DESIGN.md` and TASTE.md, migration against the ledger, functionality against BUILD.md's checklist. Look at screenshots yourself at 360, 390, 768, 1024, 1440 and 1920 pixels, plus a short laptop (1366x650), and at frames sampled during each animation, not only its end state. Include the design skills' own review checklists in the design review. Fix, then re-run what failed.
 
 **Done when** every finding is fixed or listed as open.
 

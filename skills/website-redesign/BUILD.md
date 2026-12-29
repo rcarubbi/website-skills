@@ -4,7 +4,7 @@ Follow the user's conventions file and their most recent similar project where t
 
 ## Stack
 
-Default to static HTML from a small build script, with content kept apart from templates. Use a framework when the user asks, when their other projects use one, or when a form or feature needs server code. Pick a host only if the user has none in mind.
+Build with Next.js (App Router, TypeScript), content kept apart from components and pages prerendered wherever nothing needs the server. A site already started on another stack stays on it unless the user asks to move it. Pick a host only if the user has none in mind.
 
 ## Conventions
 
